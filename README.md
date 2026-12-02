@@ -3,9 +3,9 @@
 Aplicație web pentru rezolvarea și administrarea testelor de geografie, realizată cu **Spring Boot**, **React** și **PostgreSQL**.
 
 ## Cerințe
-* Java 17+
-* Node.js 18+
-* PostgreSQL
+- Java 17+
+- Node.js 18+
+- PostgreSQL
 
 ## Pornirea proiectului
 
@@ -16,13 +16,15 @@ Creează o bază de date în PostgreSQL numită `geografie_db` și verifică dat
 ```bash
 cd backend
 .\mvnw.cmd spring-boot:run
+```
 
 ### 3. Frontend
-
+```bash
 cd frontend
 npm install
 npm run dev
+```
 
-Conturi de test
-Profesor: profesor / prof123
-Elev: elev / elev123
+## Conturi de test
+- **Profesor:** `profesor` / `prof123`
+- **Elev:** `elev` / `elev123`
